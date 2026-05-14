@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+node_modules/
+dist/
+build/
+.DS_Store
+.vscode/
