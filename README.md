@@ -271,6 +271,10 @@ percent = language_bytes / total_language_bytes * 100
 - 数据库存储历史查询
 - 更多维护指标，例如 release 频率、贡献者活跃度、标签分布
 
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
 ## 30 秒审核展示话术
 
 这是一个 GitHub 仓库健康度分析看板。用户输入公开仓库地址后，系统通过 GitHub REST API 获取仓库信息、语言、最近最多 100 条提交、Issue 和 PR 样本，再用 pandas 做清洗和聚合，过滤 Issues API 中混入的 PR 数据，计算提交趋势、Issue 关闭率、PR 状态、语言占比和一个基于规则的活跃度评分。页面使用 Streamlit 和 Plotly 展示图表，并通过 `st.cache_data` 做 10 分钟缓存，减少重复请求。项目支持可选 GitHub Token，无 token 也能跑，但会受到 GitHub API 限流影响。最后可以导出 JSON 和 CSV 报告。这个评分只代表公开 API 样本下的维护活跃度参考，不代表真实代码质量。
